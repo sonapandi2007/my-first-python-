@@ -1,3 +1,4 @@
+# multiplication of two number 
 a = 4
 b = 2
 product = a * b
