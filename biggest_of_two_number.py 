@@ -1,0 +1,8 @@
+a = 25
+b = 40
+if a > b:
+    print("Biggest number:",a)
+elif b > a:
+    print("Biggest number:",b)
+else
+    print("Both number are equal")
